@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125">
+  <defs>
+    <linearGradient id="studio" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6EF"/>
+      <stop offset="60%" stop-color="#EDE3D3"/>
+      <stop offset="100%" stop-color="#D9CBB6"/>
+    </linearGradient>
+    <radialGradient id="skin" cx="46%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#F7DFD0"/>
+      <stop offset="65%" stop-color="#E6C2AC"/>
+      <stop offset="100%" stop-color="#C99E85"/>
+    </radialGradient>
+    <linearGradient id="hair" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#3E2E24"/>
+      <stop offset="100%" stop-color="#1E1612"/>
+    </linearGradient>
+    <linearGradient id="silk" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#E5DAC7"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1125" fill="url(#studio)"/>
+  <!-- Editorial soft sunlight beam -->
+  <ellipse cx="450" cy="460" rx="340" ry="420" fill="#FFFDF8" opacity="0.45"/>
+  <!-- Sleek chignon & silhouette -->
+  <circle cx="450" cy="145" r="72" fill="url(#hair)"/>
+  <ellipse cx="450" cy="300" rx="135" ry="175" fill="url(#hair)"/>
+  <!-- Neck & Collarbone -->
+  <path d="M385 415 L370 590 C310 618 190 675 155 785 L155 1125 L745 1125 L745 785 C710 675 590 618 530 590 L515 415 Z" fill="url(#skin)"/>
+  <!-- Collarbone subtle shading -->
+  <path d="M270 672 Q365 710 432 688" fill="none" stroke="#C89B82" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <path d="M630 672 Q535 710 468 688" fill="none" stroke="#C89B82" stroke-width="5" stroke-linecap="round" opacity="0.5"/>
+  <!-- Face -->
+  <ellipse cx="450" cy="312" rx="112" ry="144" fill="url(#skin)"/>
+  <path d="M338 295 Q450 185 562 295 Q548 165 450 155 Q352 165 338 295 Z" fill="url(#hair)"/>
+  <!-- Minimalist facial features -->
+  <path d="M384 295 Q404 286 422 294" fill="none" stroke="#4D372B" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M478 294 Q496 286 516 295" fill="none" stroke="#4D372B" stroke-width="3.5" stroke-linecap="round"/>
+  <path d="M388 312 Q404 304 420 312" fill="none" stroke="#2D2019" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M480 312 Q496 304 512 312" fill="none" stroke="#2D2019" stroke-width="3.2" stroke-linecap="round"/>
+  <path d="M450 318 L444 362 L456 366" fill="none" stroke="#C9997F" stroke-width="2.5" stroke-linecap="round"/>
+  <path d="M425 402 Q450 412 475 402" fill="none" stroke="#B77C6C" stroke-width="4" stroke-linecap="round"/>
+  <!-- Off-shoulder ivory silk drape -->
+  <path d="M120 825 Q450 760 780 825 L820 1125 L80 1125 Z" fill="url(#silk)"/>
+</svg>
