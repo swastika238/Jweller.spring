@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1125">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF6EF"/>
+      <stop offset="100%" stop-color="#E7DAC7"/>
+    </linearGradient>
+    <radialGradient id="skin" cx="45%" cy="40%" r="70%">
+      <stop offset="0%" stop-color="#F6DDD0"/>
+      <stop offset="65%" stop-color="#E3BFA8"/>
+      <stop offset="100%" stop-color="#C89B81"/>
+    </radialGradient>
+  </defs>
+  <rect width="900" height="1125" fill="url(#bg)"/>
+  <!-- Cream silk fold -->
+  <path d="M0 780 Q280 690 540 810 T900 740 L900 1125 L0 1125 Z" fill="#FBF8F3"/>
+  <!-- Graceful hand & wrist silhouette -->
+  <path d="M350 1125 L380 830 C355 770 335 710 345 645 L335 450 C334 422 365 420 370 448 L392 590 L405 330 C407 298 442 298 444 330 L452 570 L476 292 C478 260 515 262 515 296 L512 575 L546 348 C550 318 584 324 580 356 L555 620 L626 520 C646 496 675 516 658 544 L568 725 C548 770 536 815 530 855 L520 1125 Z" fill="url(#skin)"/>
+</svg>
